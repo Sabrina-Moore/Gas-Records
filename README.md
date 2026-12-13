@@ -36,7 +36,8 @@ The range column contains multiple null values. seaborn drops null values automa
 recorded range by refill line chart, with markers.
 The range chart uses sequential refill positions and labels them with refill dates; it includes only records with a non-missing range and more than 12 gallons.
 
-
+# Findings
+Place visualizations and discussion here.
 
 # Future Pipeline
 `main.py` is a work in progress file for automating a reporting pipeline. The future version would consolidate the separate analyses, generate refreshed summaries and charts from the source data, and make the reporting process repeatable.
